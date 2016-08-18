@@ -1,6 +1,4 @@
 Note: This is only a sketch. The most likely this doesn't contain all the data you need to write an emulator.
-Note2: I'll use C# here.
-
 # How to write emulator #
 Two ways: Low-level emulation (LLE) and High-level emulation (HLE)
 
@@ -18,15 +16,17 @@ Two ways: Low-level emulation (LLE) and High-level emulation (HLE)
      * Host runs a theoretical Java machine (where Java code is ran and compiled
  * Three methods to do this: _Interpreting_, _Dynamic Recompiling_ and _Lists interception_.
 
-### Interpreting ###
+### Interpreting
  * Emulator executes the application line-by-line.
  * It's done by mimicking what each instruction is supposed to do.
-### Dynamic Recompiling ###
+
+### Dynamic Recompiling
  * The emulator looks at chunks of the application's processors instructions.
      * looks if this can be optimized to run better on host machine.
  * This is opposed to running each instruction one by one.
      * Results in lookup overhead penalties.
-### List interception ###
+
+### List interception
  * Some hardware require the main processor to send command lists.
      * Co-processors, like GPU and audio chip.
  * These are a series of instructions that tell the co-processor what to do.
@@ -42,11 +42,21 @@ Pros:
 
 Cons: 
  * Hardware isn't always feasible as it adds cost to the system
-
+ * Often limited to either
+     * much older systems
+     * prototype emulators that aregetting a handle on things, _or_
+     * lesser of a system like an I/O controller.
 ### HLE ###
 Pros:
- * None :D (actually there is, but I have to write about it later)
-
+ * allows a system with complete hardware to be emulated on something only a bit more powerful.
+ * It *may* also allow one without intimate knowledge of the hardware to emulate it.
+ * It may not be able to emulate special features specific to the hardware etc.
+     * that developers used to do something beyond the norm
+     * However, nowadays developers use industry-standard API, which:
+         * makes easier to emulate a system.
+         * quite possible run the application with better performance than the original.
+         * This is the approach most emulators of modern systems are taking.
+ * modern emulators use HLE, (which makes better support).
 Cons: 
  * Requires intimate knowledge of the system or its parts.
      * May not be possible if documentation is for its scarce
