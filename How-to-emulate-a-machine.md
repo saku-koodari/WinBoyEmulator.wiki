@@ -34,3 +34,20 @@ Two ways: Low-level emulation (LLE) and High-level emulation (HLE)
  * For example:
      1. Command lists going to the emulated system's GPU
      2. Intercepted and turned into DirectX or OpenGL command for the hosts' video card to process.
+
+## Which one to use? ##
+### LLE ###
+Pros:
+ * Low-lever more accurate
+
+Cons: 
+ * Hardware isn't always feasible as it adds cost to the system
+
+### HLE ###
+Pros:
+ * None :D
+
+Cons: 
+ * Requires intimate knowledge of the system or its parts.
+     * May not be possible if documentation is for its scarce
+ * Requires much powerful system than the emulated machine.
