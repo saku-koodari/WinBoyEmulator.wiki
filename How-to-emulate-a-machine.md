@@ -1,5 +1,5 @@
 Note: This is only a sketch. The most likely this doesn't contain all the data you need to write an emulator.
-# How to write emulator #
+# Emulation techniques #
 Two ways: Low-level emulation (LLE) and High-level emulation (HLE)
 
 ## LLE ##
