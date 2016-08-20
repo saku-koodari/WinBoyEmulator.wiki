@@ -15,5 +15,7 @@ http://www.z80.info/z80code.htm
 VBA - a GameBoy Advance emulator<br>
 https://github.com/visualboyadvance/visualboyadvance
 
+RealBoy
+https://realboyemulator.wordpress.com/
 CrystalBoy Game Boy Emulator<br>
 https://github.com/GoldenCrystal/CrystalBoy
