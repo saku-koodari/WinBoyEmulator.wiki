@@ -8,6 +8,7 @@ I write here stuff related Game Boy and emulation.
  * Run, Reset - methods
  * Registers as properties
  * Instruction set 
+
 ### Instruction set
 I haven't decided how to implement it. I think the memory must be implement first.
 
