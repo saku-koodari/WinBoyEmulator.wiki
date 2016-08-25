@@ -15,6 +15,12 @@ I haven't decided how to implement it. I think the memory must be implement firs
 ## Memory ##
 Error 404.
 
+## GPU ##
+At the moment I am doing (almost) exatcly like 
+http://imrannazar.com/GameBoy-Emulation-in-JavaScript:-GPU-Timings
+https://github.com/Two9A/jsGB/blob/master/js/gpu.js
+It's javascript version, so it's **fairly** easy.
+
 # 1.2 Sources #
 Sources I have used:
 
