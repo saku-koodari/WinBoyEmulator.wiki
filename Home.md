@@ -13,7 +13,7 @@ I write here stuff related Game Boy and emulation.
 I haven't decided how to implement it. I think the memory must be implement first.
 
 ## Memory ##
-Error 404.
+ See IMemory.cs/Memory.cs interface/class from the source
 
 ## GPU ##
 At the moment I am doing (almost) exatcly like 
