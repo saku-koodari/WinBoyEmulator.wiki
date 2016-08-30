@@ -1,6 +1,7 @@
 Welcome to the WinBoyEmulator wiki!
 
 I write here stuff related Game Boy and emulation.
+At the moment I don't maintain this. I am focusing the actual work of game boy emulation.
 
 ***
 # 1.1 Specsing #
