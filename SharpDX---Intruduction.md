@@ -2,7 +2,6 @@
 ## Why a Page about SharpDX
 I have had problems with choosing & implementing graphic library for the project (WinBoyEmulator). Therefore I have do some specification (here) how to use SharpDX (for this project).
 
-# SharpDX
 ## What is SharpDX?
 > SharpDX is an open-source managed .NET wrapper of the DirectX API.
  source: [http://sharpdx.org/](http://sharpdx.org/). [Source code](https://github.com/sharpdx/SharpDX)
