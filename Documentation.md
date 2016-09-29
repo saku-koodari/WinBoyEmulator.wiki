@@ -3,7 +3,7 @@ This page contains some documentation about WinBoyEmulator
 
 ## Concept
 
-![concept](https://drive.google.com/file/d/0BySt_b0vBSh8WkRUREVrd04zV0k/view?usp=sharing)
+![](https://drive.google.com/open?id=0BySt_b0vBSh8WkRUREVrd04zV0k)
 
 ## GameBoy Colors
 Integer values for colors. 
