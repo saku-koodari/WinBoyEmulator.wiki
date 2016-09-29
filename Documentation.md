@@ -1,10 +1,6 @@
 # Documentation
 This page contains some documentation about WinBoyEmulator
 
-## Concept
-
-![](https://drive.google.com/open?id=0BySt_b0vBSh8WkRUREVrd04zV0k)
-
 ## GameBoy Colors
 Integer values for colors. 
 We are using struct System.Drawing.Color (from assembly System.Drawing) 
