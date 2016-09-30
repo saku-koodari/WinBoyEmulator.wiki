@@ -12,6 +12,23 @@ To keep this simple project communicate each other with factory classes (GameBoy
 [[https://github.com/saku-kaarakainen/WinBoyEmulator/blob/sharpgraphics/documentation/concept.png]]
 
 ## GameBoy Colors
+
+GameBoy.GPU.Screen.Data stores 'virtual' screen. It's value is RGB (Red, Blue, Green) as hex value. So it's from #000000 (0) to #FFFFFF (16777215).
+
+For example
+```C#
+Screen.Data[0] = #FFFFFF; // location x=0, y=0, Color.White
+// ... 
+
+// Width = 160, Height = 140
+// Use mod!
+// 6000 / 160 (width) = 37.5 => 37 (index 37-1=36)
+// 6000 = 160 * 37 + 80
+Screen.Data[6000] = #00FF00 // location, x=36, y=80. Color=Blue
+```
+
+### First sketch of colors
+
 Integer values for colors. 
 We are using struct System.Drawing.Color (from assembly System.Drawing) 
 
