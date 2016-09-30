@@ -2,7 +2,13 @@
 This page contains some documentation about WinBoyEmulator
 
 ## Concept
-
+The 'big picture' of WinBoyEmulator. As you can see, the Emulator itself is still a pretty spaghetti code. I will redesign it right after video rendering works.
+Idea is to keep 
+ * startup program (WinBoyEmulator.Forms),
+ * the emulator (WiBoyEmulator.GameBoy) and
+ * rendering (WinBoyEmulator.Rendering)
+as separate from each other as possible. Then you can later switch GameBoy to GameBoyAdvance easily for example, if you want to.
+To keep this simple project communicate each other with factory classes (GameBoy/Emulator.cs & Rendering/Renderer.cs).
 [[https://github.com/saku-kaarakainen/WinBoyEmulator/blob/sharpgraphics/documentation/concept.png]]
 
 ## GameBoy Colors
