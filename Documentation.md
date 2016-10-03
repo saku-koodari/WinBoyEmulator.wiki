@@ -23,7 +23,7 @@ Screen.Data[0] = #FFFFFF; // location x=0, y=0, Color.White
 // Width = 160, Height = 140
 // x = Math.Floor(index / Width)
 // y = index % Width;
-Screen.Data[6000] = #00FF00 // location, x=36, y=80. Color=Blue
+Screen.Data[6000] = #00FF00; // location, x=36, y=80. Color=Blue
 ```
 
 ### First sketch of colors
