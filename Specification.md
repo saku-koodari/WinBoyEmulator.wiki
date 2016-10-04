@@ -1,5 +1,5 @@
 # Documentation
-This page contains some documentation about WinBoyEmulator
+This page contains some specification about WinBoyEmulator.
 
 ## Concept
 The 'big picture' of WinBoyEmulator. As you can see, the Emulator itself is still a pretty spaghetti code. I will redesign it right after video rendering works.
@@ -37,3 +37,15 @@ We are using struct System.Drawing.Color (from assembly System.Drawing)
 | Silver | 1     | #DDC0C0C0  |
 | Gray   | 2     | #FF808080  |
 | Black  | 3     | #FF000000  |
+
+GPU's screen data
+My initial sketch was to use following kind of class:
+```C#
+// namespace GameBoy.GPU
+public Screen {
+    public int Width { get; set; }
+    public int Height { get; set; }
+    public int[] Data { get; set; }
+}
+```
+However, as you would think, int[] Data is a way too slow. Therefore I have to convert it into MemoryStream. Also, it might be better if memory handling is done in another project. Then you can even use a different language if needed.
