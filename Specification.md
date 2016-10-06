@@ -38,7 +38,8 @@ We are using struct System.Drawing.Color (from assembly System.Drawing)
 | Gray   | 2     | #FF808080  |
 | Black  | 3     | #FF000000  |
 
-GPU's screen data
+## Data type
+### Screen of GPU
 My initial sketch was to use following kind of class:
 ```C#
 // namespace GameBoy.GPU
